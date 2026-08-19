@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои Работы | Rustamovich</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА НА СТРАНИЦЕ ПРОЕКТОВ -->
+    <header class="site-header">
+        <div class="logo">MySite</div>
+        <nav class="nav-menu">
+            <!-- Ссылки ведут обратно на главную страницу index.html -->
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="projects.html" class="nav-link">Проекты</a>
+            <a href="index.html#contacts" class="nav-link">Контакты</a>
+            <button id="theme-btn" class="theme-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1 class="section-title">Галерея лучших работ</h1>
+        
+        <!-- СЕТКА ДЛЯ РАБОТ ИЗ РАЗНЫХ ПРОГРАММ -->
+        <div class="projects-grid">
+            
+            <!-- РАБОТА 1: PHOTOSHOP -->
+            <article class="card">
+                <img src="images/my-ps.jpg" alt="Работа в Photoshop" class="card-image">
+                <div class="card-content">
+                    <h3>Дизайн и ретушь в Photoshop</h3>
+                    <p>Пример профессиональной обработки изображения, цветокоррекции и создания коллажа в Adobe Photoshop.</p>
+                    <!-- Клик по кнопке откроет саму картинку my-ps.jpg на весь экран в новой вкладке -->
+                    <a href="images/my-ps.jpg" target="_blank" class="btn">Посмотреть оригинал</a>
+                </div>
+            </article>
+
+            <!-- РАБОТА 2: FIGMA -->
+            <article class="card">
+                <img src="images/my-figma.jpg" alt="Макет сайта в Figma" class="card-image">
+                <div class="card-content">
+                    <h3>Интерфейс приложения в Figma</h3>
+                    <p>Продуманный UI/UX макет мобильного приложения с настроенными компонентами и автолейаутами.</p>
+                    <a href="images/my-figma.jpg" target="_blank" class="btn">Посмотреть оригинал</a>
+                </div>
+            </article>
+
+            <!-- РАБОТА 3: AUTOCAD / 3DMAX -->
+            <article class="card">
+                <img src="images/my-cad.jpg" alt="Чертеж в AutoCAD" class="card-image">
+                <div class="card-content">
+                    <h3>Проектирование и 3D Модель</h3>
+                    <p>Точный чертеж конструкции выполненный в AutoCAD и визуализированный в среде 3DMAX.</p>
+                    <a href="images/my-cad.jpg" target="_blank" class="btn">Посмотреть оригинал</a>
+                </div>
+            </article>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 MySite. Все права защищены. Создано Рустамовичем.</p>
+    </footer>
+
+    <!-- Подключаем скрипт, чтобы работала кнопка смены темы -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моё Профессиональное Портфолио | Rustamovich</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ШАПКА САЙТА -->
+    <header class="site-header">
+        <div class="logo">MySite</div>
+        
+        <nav class="nav-menu">
+            <a href="#" class="nav-link">Главная</a>
+            <a href="projects.html" class="nav-link">Проекты</a>
+            <a href="#contacts" class="nav-link">Контакты</a>
+            <button id="theme-btn" class="theme-toggle">🌙</button>
+        </nav>
+    </header>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <main class="container">
+        
+        <!-- СЕКЦИЯ С ПРОЕКТАМИ (ГЛАВНЫЙ ЭКРАН) -->
+        <section class="projects-section" id="projects">
+            <h2 class="section-title">Мои Работы</h2>
+            
+            <div class="projects-grid">
+                
+                <!-- Карточка 1 -->
+                <article class="card">
+                    <img src="images/p1.jpg" alt="Веб-сайт Лендинг" class="card-image">
+                    <div class="card-content">
+                        <h3>Веб-сайт "Лендинг"</h3>
+                        <p>Адаптивная страница для бизнеса. Использованы современные теги и чистый CSS.</p>
+                        <a href="#" class="btn">Смотреть</a>
+                    </div>
+                </article>
+
+                <!-- Карточка 2 -->
+                <article class="card">
+                    <img src="images/p2.jpg" alt="Интернет-магазин" class="card-image">
+                    <div class="card-content">
+                        <h3>Интернет-магазин</h3>
+                        <p>Макет каталога товаров с удобной сеткой и красивыми анимациями кнопок.</p>
+                        <a href="#" class="btn">Смотреть</a>
+                    </div>
+                </article>
+
+                <!-- Карточка 3 -->
+                <article class="card">
+                    <img src="images/p3.jpg" alt="Блог на JS" class="card-image">
+                    <div class="card-content">
+                        <h3>Блог на JS</h3>
+                        <p>Будущий проект, который мы оживим с помощью скриптов и динамической смены тем.</p>
+                        <a href="#" class="btn">Смотреть</a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- УЛЬТИМАТИВНАЯ СЕКЦИЯ: ОБО МНЕ И НАВЫКИ -->
+        <section class="about-section" id="about">
+            <h2 class="section-title">Обо мне</h2>
+            
+            <div class="about-container">
+                <!-- Левая сторона: Подробная инфа -->
+                <div class="about-text">
+                    <h3>Привет, я Rustamovich!</h3>
+                    <p>Я начинающий веб-разработчик с мощной базой в сфере дизайна и проектирования. Помимо написания кода, я активно изучаю <strong>Английский язык</strong>, что помогает мне читать мировую документацию и развиваться в IT без границ.</p>
+                    <p>В свободное время я стабильно занимаюсь <strong>футболом</strong> — спорт помогает мне держать фокус, развивает командный дух и дисциплину, которую я переношу на создание своих цифровых проектов.</p>
+                    <p>Моя цель — создавать не просто работающие сайты, а эстетичные, удобные интерфейсы, продуманные до мелочей.</p>
+                </div>
+                
+                <!-- Правая сторона: Твои реальные навыки -->
+                <div class="about-skills">
+                    <h3>Мой стек и инструменты</h3>
+                    
+                    <h4 class="skills-subtitle">Программирование:</h4>
+                    <div class="skills-grid">
+                        <div class="skill-badge">🌐 HTML5 / CSS3</div>
+                        <div class="skill-badge">⚡ JavaScript</div>
+                        <div class="skill-badge">💻 VS Code</div>
+                        <div class="skill-badge">🚀 GitHub & Git</div>
+                    </div>
+
+                    <h4 class="skills-subtitle">Графика, 3D и UI/UX дизайн:</h4>
+                    <div class="skills-grid">
+                        <div class="skill-badge">🎨 Adobe Photoshop</div>
+                        <div class="skill-badge">✏️ Adobe Illustrator</div>
+                        <div class="skill-badge">📖 Adobe InDesign</div>
+                        <div class="skill-badge">📐 AutoCAD</div>
+                        <div class="skill-badge">🧊 3DMAX</div>
+                        <div class="skill-badge">💎 Figma</div>
+                        <div class="skill-badge">📋 Miro</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ: ФОРМА ОБРАТНОЙ СВЯЗИ -->
+        <section class="contact-section">
+            <h2 class="section-title">Связаться со мной</h2>
+            <p class="contact-subtitle">Оставьте сообщение, и я отвечу вам в ближайшее время!</p>
+            
+            <!-- Форма отправляет данные на твой Formspree -->
+            <form action="https://formspree.io/f/xljrarod" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="user-email">Ваш Email:</label>
+                    <input type="email" id="user-email" name="email" placeholder="example@mail.com" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="user-message">Сообщение:</label>
+                    <textarea id="user-message" name="message" rows="5" placeholder="Введите ваше сообщение..." required></textarea>
+                </div>
+                
+                <button type="submit" class="btn form-btn">Отправить сообщение</button>
+            </form>
+        </section>
+
+       </main>
+
+    <!-- ОТДЕЛЬНАЯ КРУТАЯ СЕКЦИЯ КОНТАКТОВ С БОЛЬШИМИ ИКОНКАМИ -->
+    <section class="mega-contacts" id="contacts">
+        <div class="container">
+            <h2 class="section-title">Давайте общаться!</h2>
+            <p class="contact-subtitle" style="text-align: center; margin-top: -30px; margin-bottom: 50px;">Свяжитесь со мной в один клик</p>
+            
+            <div class="contacts-big-grid">
+                
+                <!-- Кнопка 1: ЗВОНИЛКА (Замени номер телефона на свой реальный) -->
+                <a href="tel:+998555107444" class="huge-contact-btn phone-style">
+                    <span class="huge-icon">📞</span>
+                    <h3>Позвонить мне</h3>
+                    <p>Открыть в приложении телефона</p>
+                </a>
+
+                <!-- Кнопка 2: TELEGRAM -->
+                <a href="https://t.me/yettiyus" target="_blank" class="huge-contact-btn telegram-style">
+                    <span class="huge-icon">✈️</span>
+                    <h3>Telegram</h3>
+                    <p>Написать в чат @yettiyus</p>
+                </a>
+
+                <!-- Кнопка 3: INSTAGRAM -->
+                <a href="https://instagram.com/rstmv1c_m" target="_blank" class="huge-contact-btn instagram-style">
+                    <span class="huge-icon">📸</span>
+                    <h3>Instagram</h3>
+                    <p>Перейти в профиль @rstmv1c_m</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- МИНИМАЛИСТИЧНЫЙ ПОДВАЛ ТОЛЬКО ДЛЯ КОПИРАЙТА -->
+    <footer class="site-footer">
+        <p>&copy; 2026 MySite. Все права защищены. Создано Рустамовичем в VS Code.</p>
+    </footer>
+
+    <!-- ВСПЛЫВАЮЩЕЕ МОДАЛЬНОЕ ОКНО -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2 id="modal-title">Название проекта</h2>
+            <p id="modal-text">Здесь будет подробное описание проекта, которое подгрузится динамически!</p>
+        </div>
+    </div>
+
+    <!-- ПОДКЛЮЧЕНИЕ СКРИПТОВ -->
+    <script src="script.js"></script>
+</body>
+</html>
